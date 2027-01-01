@@ -1,3 +1,13 @@
+HR Attrition Analysis | Microsoft Excel
+
+This project analyzes employee attrition at Northwind using records for 1,500 employees. It examines which departments and job roles lose the most people, how attrition differs by salary band, and how long employees stay before leaving.
+
+I used Excel formulas (COUNTIFS, AVERAGEIFS, IF) and date calculations to build summary tables and a one-page dashboard with four charts.
+
+The overall attrition rate was 22.3%, and 83% of leavers left within their first 12 months. The low salary band had the highest attrition (28.5%), and Front Desk Lead was the highest job role (35.6%). These results suggest focusing on onboarding and reviewing pay and career paths for lower-band roles.
+
+
+
 HR Attrition Analysis (Excel)
 
 Analysis of employee attrition for Northwind, covering 1,500 employees, built entirely in Microsoft Excel.
